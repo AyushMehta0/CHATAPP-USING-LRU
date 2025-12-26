@@ -1,0 +1,8 @@
+{
+  "name": "CatLRU Chat - By Ayush Mehta",
+  "description": "A cat-themed chat application implementing a Least Recently Used (LRU) cache mechanism for managing active conversations, powered by Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
